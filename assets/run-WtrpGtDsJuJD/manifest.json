@@ -1,0 +1,55 @@
+{
+  "storyId": "WtrpGtDsJuJD",
+  "assets": [
+    {
+      "id": "8h0q_7-p",
+      "type": "headline_card",
+      "filePath": "WtrpGtDsJuJD/visual/headline_card.png",
+      "format": "png",
+      "width": 1080,
+      "height": 1080,
+      "sha256": "96d2fb7f085de8558e3bfdcd58f321c0245e83893107a5d6085fa216af1013ca",
+      "sizeBytes": 905013,
+      "altText": "Hook slide: Google just expanded AI's competitive proving ground",
+      "generatedAt": "2026-02-02T17:18:38.907Z"
+    },
+    {
+      "id": "tlHu-S0t",
+      "type": "bullet_card",
+      "filePath": "WtrpGtDsJuJD/visual/bullet_card_1.png",
+      "format": "png",
+      "width": 1080,
+      "height": 1080,
+      "sha256": "583270704611545b6baf655bfe13f861cd4b63aa208a673d3253b9d982935ab6",
+      "sizeBytes": 738419,
+      "altText": "Content slide 1: Models now face bluffing and deception, not just perfect-information games",
+      "generatedAt": "2026-02-02T17:18:40.622Z"
+    },
+    {
+      "id": "gyMZofm-",
+      "type": "bullet_card",
+      "filePath": "WtrpGtDsJuJD/visual/bullet_card_2.png",
+      "format": "png",
+      "width": 1080,
+      "height": 1080,
+      "sha256": "72743015d3ba1464075c2a166bb0f47a180e92a9c1bf624575d9c5f6fb4de0fd",
+      "sizeBytes": 685456,
+      "altText": "Content slide 2: Google AI Blog confirms expanded Game Arena benchmarks",
+      "generatedAt": "2026-02-02T17:18:42.311Z"
+    },
+    {
+      "id": "A_ShLWVX",
+      "type": "bullet_card",
+      "filePath": "WtrpGtDsJuJD/visual/bullet_card_3.png",
+      "format": "png",
+      "width": 1080,
+      "height": 1080,
+      "sha256": "012a1667cec0e62b561648dbdc22b77976d0736dd6eb6e69ddc3068c5fa0dc58",
+      "sizeBytes": 678350,
+      "altText": "Content slide 3: Leaderboard pressure forces real-world reasoning, not scripted demos",
+      "generatedAt": "2026-02-02T17:18:43.980Z"
+    }
+  ],
+  "primaryHeadlineCardId": "8h0q_7-p",
+  "generatedAt": "2026-02-02T17:18:43.980Z"
+}

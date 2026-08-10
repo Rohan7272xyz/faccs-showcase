@@ -1,0 +1,229 @@
+{
+  "stageName": "qa",
+  "decision": {
+    "halt": false
+  },
+  "result": {
+    "decision": "approve",
+    "rationale": "All 28 quality checks passed",
+    "checks": [
+      {
+        "checkName": "banned_phrase",
+        "status": "passed",
+        "message": "No banned phrases detected",
+        "actualValue": [],
+        "expectedValue": []
+      },
+      {
+        "checkName": "banned_pattern",
+        "status": "passed",
+        "message": "No banned patterns detected",
+        "actualValue": [],
+        "expectedValue": []
+      },
+      {
+        "checkName": "banned_domain",
+        "status": "passed",
+        "message": "No banned domains in sources",
+        "actualValue": [],
+        "expectedValue": []
+      },
+      {
+        "checkName": "publish_cap",
+        "status": "passed",
+        "message": "0 stories published today (limit: 100)",
+        "actualValue": 0,
+        "expectedValue": 100
+      },
+      {
+        "checkName": "time_between_publish",
+        "status": "passed",
+        "message": "N/A hours since last publish (min: 0)",
+        "expectedValue": 0
+      },
+      {
+        "checkName": "revision_limit",
+        "status": "passed",
+        "message": "1 revisions (limit: 3)",
+        "actualValue": 1,
+        "expectedValue": 3
+      },
+      {
+        "checkName": "duplicate_url",
+        "status": "passed",
+        "message": "No duplicate URLs in sources",
+        "actualValue": [],
+        "expectedValue": []
+      },
+      {
+        "checkName": "duplicate_headline",
+        "status": "passed",
+        "message": "Headline is unique within dedupe window",
+        "actualValue": 0,
+        "expectedValue": 0.85
+      },
+      {
+        "checkName": "primary_source_required",
+        "status": "passed",
+        "message": "Primary source citation present",
+        "actualValue": true,
+        "expectedValue": true
+      },
+      {
+        "checkName": "headline_length",
+        "status": "passed",
+        "message": "Headline length 52 within limits (20-100)",
+        "actualValue": 52,
+        "expectedValue": {
+          "min": 20,
+          "max": 100
+        }
+      },
+      {
+        "checkName": "headline_no_question",
+        "status": "passed",
+        "message": "Headline is a statement (not a question)",
+        "actualValue": false,
+        "expectedValue": false
+      },
+      {
+        "checkName": "headline_no_first_person",
+        "status": "passed",
+        "message": "Headline avoids first person",
+        "actualValue": false,
+        "expectedValue": false
+      },
+      {
+        "checkName": "citation_count",
+        "status": "passed",
+        "message": "1 citation(s) within limits (1-5)",
+        "actualValue": 1,
+        "expectedValue": {
+          "min": 1,
+          "max": 5
+        }
+      },
+      {
+        "checkName": "bullet_point_count",
+        "status": "passed",
+        "message": "3 content slide(s) (required: 3)",
+        "actualValue": 3,
+        "expectedValue": 3
+      },
+      {
+        "checkName": "bullet_point_length",
+        "status": "passed",
+        "message": "All content slides within 200 char limit",
+        "actualValue": [],
+        "expectedValue": 200
+      },
+      {
+        "checkName": "why_it_matters_length",
+        "status": "passed",
+        "message": "Consequence slide length 68 within limits (50-500)",
+        "actualValue": 68,
+        "expectedValue": {
+          "min": 50,
+          "max": 500
+        }
+      },
+      {
+        "checkName": "substance_score",
+        "status": "passed",
+        "message": "Substance score not provided (skipped)",
+        "expectedValue": 50
+      },
+      {
+        "checkName": "source_age",
+        "status": "passed",
+        "message": "Oldest source is 0.3122188888888889h old (max: 1h)",
+        "actualValue": 0.3122188888888889,
+        "expectedValue": 1
+      },
+      {
+        "checkName": "visual_assets",
+        "status": "passed",
+        "message": "All required visual assets present: headline_card",
+        "actualValue": [
+          "headline_card",
+          "bullet_card",
+          "bullet_card",
+          "bullet_card"
+        ],
+        "expectedValue": [
+          "headline_card"
+        ]
+      },
+      {
+        "checkName": "platform_caption_length",
+        "status": "passed",
+        "message": "All captions within platform limits",
+        "actualValue": [],
+        "expectedValue": []
+      },
+      {
+        "checkName": "platform_hashtag_count",
+        "status": "passed",
+        "message": "All hashtag counts within platform limits",
+        "actualValue": [],
+        "expectedValue": []
+      },
+      {
+        "checkName": "frame_headline_length",
+        "status": "passed",
+        "message": "All frame headlines within 100 char limit",
+        "actualValue": [],
+        "expectedValue": 100
+      },
+      {
+        "checkName": "frame_citation_url",
+        "status": "passed",
+        "message": "All frames include source URL in citations",
+        "actualValue": 1,
+        "expectedValue": 1
+      },
+      {
+        "checkName": "frame_no_question",
+        "status": "passed",
+        "message": "All frame headlines are statements",
+        "actualValue": [],
+        "expectedValue": []
+      },
+      {
+        "checkName": "frame_banned_phrase",
+        "status": "passed",
+        "message": "No banned phrases in frame content",
+        "actualValue": [],
+        "expectedValue": []
+      },
+      {
+        "checkName": "hedging_language",
+        "status": "passed",
+        "message": "No hedging language detected",
+        "actualValue": [],
+        "expectedValue": []
+      },
+      {
+        "checkName": "generic_consequence",
+        "status": "passed",
+        "message": "Consequence slide is specific and substantive",
+        "actualValue": 68,
+        "expectedValue": "specific consequence"
+      },
+      {
+        "checkName": "slide_count",
+        "status": "passed",
+        "message": "Exactly 4 slides present",
+        "actualValue": 4,
+        "expectedValue": 4
+      }
+    ],
+    "reviseTargetStage": null,
+    "reviseInstructions": null,
+    "passedCount": 28,
+    "failedCount": 0,
+    "warningCount": 0
+  },
+  "executedAt": "2026-02-02T17:18:43.994Z",
+  "durationMs": 0
+}

@@ -1,0 +1,164 @@
+> faccs-ai-news@0.1.0 faccs:run
+> tsx src/cli/index.ts run
+=== FACCS AI News Branch ===
+Orchestrator v0.2.0
+Initializing environment...
+Branch: ai_news
+Starting pipeline...
+Created new story: 1JNZlW_q7_yW
+[1JNZlW_q7_yW] Running stage: SCANNER
+[1JNZlW_q7_yW] Running stage: FILTER
+[1JNZlW_q7_yW] Running stage: SYNTHESIZER
+[1JNZlW_q7_yW] Running stage: VISUAL
+[Visual] Sourcing unique images for each slide...
+[Visual] Slide 1 (Headline): Sourcing hero image...
+[Visual] Slide 1: "WebGrader: Training LLMs for Web Development with ..."
+[ImageSourcer] Starting smart image pipeline...
+[ImageStrategy] Analyzing story for optimal visual approach...
+[ImageStrategy] LLM not configured
+[ImageStrategy] Using fallback strategy
+  → Strategy: ai_generate (concept)
+  → Query: AI technology abstract visualization, WebGrader: Training LLMs for Web Development with Self-Evolving Pro..., dark moody background, cinematic lighting, dramatic, no text
+  ⚠ No OpenAI API key found
+  → AI generation failed, trying web search
+  → Query: "AI technology abstract visualization, WebGrader: Training LLMs for Web Development with Self-Evolving Pro..., dark moody background, cinematic lighting, dramatic, no text"
+  → Trying Unsplash...
+  → Unsplash: No API key configured
+  → Trying Pexels...
+  → Pexels: No API key configured
+  → Trying DuckDuckGo...
+  → DuckDuckGo: Searching "AI technology abstract visualization, WebGrader: Training LLMs for Web Development with Self-Evolving Pro..., dark moody background, cinematic lighting, dramatic, no text"
+  → DuckDuckGo: Found 0 results
+  → Trying Bing...
+  → Bing: Searching "AI technology abstract visualization, WebGrader: Training LLMs for Web Development with Self-Evolving Pro..., dark moody background, cinematic lighting, dramatic, no text"
+  → Bing: Found 15 results
+  → Vision Judge: Evaluating 5 images for scroll-stoppingness...
+  → Vision Judge: No API key configured
+  → Vision judge unavailable, using keyword scoring
+  → Selected: Image result for AI technology abstract visualization, WebGrader: Training LLMs for Web Development with Self-Evolving Pro..., dark moody background, cinematic lighting, dramatic, no text...
+  → Source image resolution: 3552x1960
+  → Replicate API not configured, skipping upscaling
+  → Applying scroll-stopping enhancement...
+  ✓ Enhancement applied
+  ✓ Image sourced: Web (fallback): AI technology abstract visualization, WebGrader: Training LLMs for Web Development with Self-Evolving Pro..., dark moody background, cinematic lighting, dramatic, no text (1563385 bytes)
+  → Strategy: ai_generate (concept)
+  → Query: AI technology abstract visualization, WebGrader: Training LLMs for Web Development with Self-Evolving Pro..., dark moody background, cinematic lighting, dramatic, no text
+  → Source: Web (fallback): AI technology abstract visualization, WebGrader: Training LLMs for Web Development with Self-Evolving Pro..., dark moody background, cinematic lighting, dramatic, no text, Upscaled: false
+[Visual] Slide 2 (Mechanism): Sourcing image...
+[Visual] Slide 2: "arXiv:2608.06474v1 Announce Type: new Abstract: La..."
+[ImageSourcer] Starting smart image pipeline...
+  ⚠ No OpenAI API key found
+  → All sources failed, generating procedural background
+  ✓ Image sourced: Procedural generation (774442 bytes)
+  → Source: Procedural generation, Upscaled: false
+[Visual] Slide 3 (Authority): Sourcing image...
+[Visual] Slide 3: "Reported by arXiv CS.AI, a well-established source..."
+[ImageSourcer] Starting smart image pipeline...
+  ⚠ No OpenAI API key found
+  → All sources failed, generating procedural background
+  ✓ Image sourced: Procedural generation (773693 bytes)
+  → Source: Procedural generation, Upscaled: false
+[Visual] Slide 4 (Consequence): Sourcing image...
+[Visual] Slide 4: "Key topics: ai, llm, training, language model...."
+[ImageSourcer] Starting smart image pipeline...
+  ⚠ No OpenAI API key found
+  → All sources failed, generating procedural background
+  ✓ Image sourced: Procedural generation (772891 bytes)
+  → Source: Procedural generation, Upscaled: false
+[Visual] ✓ Sourced 4 unique images
+[1JNZlW_q7_yW] Running stage: PACKAGING
+[1JNZlW_q7_yW] Running stage: QA
+[1JNZlW_q7_yW] REVISION 1/3 -> synthesizer
+[1JNZlW_q7_yW] Running stage: SYNTHESIZER
+[1JNZlW_q7_yW] Running stage: VISUAL
+[Visual] Sourcing unique images for each slide...
+[Visual] Slide 1 (Headline): Sourcing hero image...
+[Visual] Slide 1: "WebGrader: Training LLMs for Web Development with ..."
+[ImageSourcer] Starting smart image pipeline...
+  ✓ Using cached image
+  → Source: Cached, Upscaled: false
+[Visual] Slide 2 (Mechanism): Sourcing image...
+[Visual] Slide 2: "arXiv:2608.06474v1 Announce Type: new Abstract: La..."
+[ImageSourcer] Starting smart image pipeline...
+  ✓ Using cached image
+  → Source: Cached, Upscaled: false
+[Visual] Slide 3 (Authority): Sourcing image...
+[Visual] Slide 3: "Reported by arXiv CS.AI, a well-established source..."
+[ImageSourcer] Starting smart image pipeline...
+  ✓ Using cached image
+  → Source: Cached, Upscaled: false
+[Visual] Slide 4 (Consequence): Sourcing image...
+[Visual] Slide 4: "Key topics: ai, llm, training, language model...."
+[ImageSourcer] Starting smart image pipeline...
+  ✓ Using cached image
+  → Source: Cached, Upscaled: false
+[Visual] ✓ Sourced 4 unique images
+[1JNZlW_q7_yW] Running stage: PACKAGING
+[1JNZlW_q7_yW] Running stage: QA
+[1JNZlW_q7_yW] REVISION 2/3 -> synthesizer
+[1JNZlW_q7_yW] Running stage: SYNTHESIZER
+[1JNZlW_q7_yW] Running stage: VISUAL
+[Visual] Sourcing unique images for each slide...
+[Visual] Slide 1 (Headline): Sourcing hero image...
+[Visual] Slide 1: "WebGrader: Training LLMs for Web Development with ..."
+[ImageSourcer] Starting smart image pipeline...
+  ✓ Using cached image
+  → Source: Cached, Upscaled: false
+[Visual] Slide 2 (Mechanism): Sourcing image...
+[Visual] Slide 2: "arXiv:2608.06474v1 Announce Type: new Abstract: La..."
+[ImageSourcer] Starting smart image pipeline...
+  ✓ Using cached image
+  → Source: Cached, Upscaled: false
+[Visual] Slide 3 (Authority): Sourcing image...
+[Visual] Slide 3: "Reported by arXiv CS.AI, a well-established source..."
+[ImageSourcer] Starting smart image pipeline...
+  ✓ Using cached image
+  → Source: Cached, Upscaled: false
+[Visual] Slide 4 (Consequence): Sourcing image...
+[Visual] Slide 4: "Key topics: ai, llm, training, language model...."
+[ImageSourcer] Starting smart image pipeline...
+  ✓ Using cached image
+  → Source: Cached, Upscaled: false
+[Visual] ✓ Sourced 4 unique images
+[1JNZlW_q7_yW] Running stage: PACKAGING
+[1JNZlW_q7_yW] Running stage: QA
+[1JNZlW_q7_yW] REVISION 3/3 -> synthesizer
+[1JNZlW_q7_yW] Running stage: SYNTHESIZER
+[1JNZlW_q7_yW] Running stage: VISUAL
+[Visual] Sourcing unique images for each slide...
+[Visual] Slide 1 (Headline): Sourcing hero image...
+[Visual] Slide 1: "WebGrader: Training LLMs for Web Development with ..."
+[ImageSourcer] Starting smart image pipeline...
+  ✓ Using cached image
+  → Source: Cached, Upscaled: false
+[Visual] Slide 2 (Mechanism): Sourcing image...
+[Visual] Slide 2: "arXiv:2608.06474v1 Announce Type: new Abstract: La..."
+[ImageSourcer] Starting smart image pipeline...
+  ✓ Using cached image
+  → Source: Cached, Upscaled: false
+[Visual] Slide 3 (Authority): Sourcing image...
+[Visual] Slide 3: "Reported by arXiv CS.AI, a well-established source..."
+[ImageSourcer] Starting smart image pipeline...
+  ✓ Using cached image
+  → Source: Cached, Upscaled: false
+[Visual] Slide 4 (Consequence): Sourcing image...
+[Visual] Slide 4: "Key topics: ai, llm, training, language model...."
+[ImageSourcer] Starting smart image pipeline...
+  ✓ Using cached image
+  → Source: Cached, Upscaled: false
+[Visual] ✓ Sourced 4 unique images
+[1JNZlW_q7_yW] Running stage: PACKAGING
+[1JNZlW_q7_yW] Running stage: QA
+[1JNZlW_q7_yW] REJECTED: 1 unfixable check(s) failed: revision_limit
+==================================================
+✗ STORY REJECTED
+Story ID: 1JNZlW_q7_yW
+Branch: ai_news
+Status: rejected
+Duration: 61.59s
+Revisions: 3
+Halted at: qa
+Reason: 1 unfixable check(s) failed: revision_limit
+Stages completed: scanner -> filter -> synthesizer -> visual -> packaging -> qa -> synthesizer -> visual -> packaging -> qa -> synthesizer -> visual -> packaging -> qa -> synthesizer -> visual -> packaging -> qa
+Output directory: out/1JNZlW_q7_yW
+==================================================

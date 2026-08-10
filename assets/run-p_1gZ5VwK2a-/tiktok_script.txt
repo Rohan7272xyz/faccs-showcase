@@ -1,0 +1,26 @@
+TIKTOK VIDEO SCRIPT
+===================
+
+[HOOK - 3 seconds]
+"AlphaMissense
+                      Find root causes of rare geneti..."
+
+[MAIN CONTENT - 30-60 seconds]
+
+Point 1:
+Predict protein structures with high accuracy
+
+Point 2:
+Reported by DeepMind Blog, a highly trusted source for AI news.
+
+Point 3:
+This development may impact how we think about AI capabilities and applications.
+
+[CONCLUSION - 10 seconds]
+This development represents ongoing progress in artificial intelligence research and may influence future applications. This story from DeepMind Blog provides insight into the current state of AI development and where the field is heading.
+
+[CALL TO ACTION]
+Follow for more AI news explained simply.
+
+[SOURCES]
+- DeepMind Blog: https://deepmind.google/blog/a-catalogue-of-genetic-mutations-to-help-pinpoint-the-cause-of-diseases

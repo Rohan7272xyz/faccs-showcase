@@ -1,0 +1,86 @@
+{
+  "_note": "EXCERPT of out/WtrpGtDsJuJD/final/audit_summary.json from the private ai-FACCS repo. Only the six committed pipeline stages are shown; see assets/SOURCES.md for what was omitted and why. No values were altered.",
+  "storyId": "WtrpGtDsJuJD",
+  "status": "approved",
+  "headline": "Google just expanded AI's competitive proving ground",
+  "createdAt": "2026-02-02 17:15:54",
+  "updatedAt": "2026-02-02 17:19:48",
+  "stages": [
+    {
+      "stageName": "scanner",
+      "status": "completed",
+      "decision": "continue",
+      "rationale": "Candidates found",
+      "startedAt": "2026-02-02 17:15:54",
+      "finishedAt": "2026-02-02 17:16:18",
+      "durationMs": 24000,
+      "artifacts": [
+        "out/WtrpGtDsJuJD/scanner/output.json"
+      ]
+    },
+    {
+      "stageName": "filter",
+      "status": "completed",
+      "decision": "continue",
+      "rationale": "Candidate selected",
+      "startedAt": "2026-02-02 17:16:18",
+      "finishedAt": "2026-02-02 17:16:18",
+      "durationMs": 0,
+      "artifacts": [
+        "out/WtrpGtDsJuJD/filter/output.json"
+      ]
+    },
+    {
+      "stageName": "synthesizer",
+      "status": "completed",
+      "decision": "continue",
+      "rationale": "Draft synthesized",
+      "startedAt": "2026-02-02 17:18:01",
+      "finishedAt": "2026-02-02 17:18:05",
+      "durationMs": 4000,
+      "artifacts": [
+        "out/WtrpGtDsJuJD/synthesizer/output.json",
+        "out/WtrpGtDsJuJD/synthesizer/output.json"
+      ]
+    },
+    {
+      "stageName": "visual",
+      "status": "completed",
+      "decision": "continue",
+      "rationale": "Visuals generated",
+      "startedAt": "2026-02-02 17:18:05",
+      "finishedAt": "2026-02-02 17:18:43",
+      "durationMs": 38000,
+      "artifacts": [
+        "out/WtrpGtDsJuJD/visual/output.json",
+        "out/WtrpGtDsJuJD/visual/output.json"
+      ]
+    },
+    {
+      "stageName": "packaging",
+      "status": "completed",
+      "decision": "continue",
+      "rationale": "Packages created",
+      "startedAt": "2026-02-02 17:18:43",
+      "finishedAt": "2026-02-02 17:18:43",
+      "durationMs": 0,
+      "artifacts": [
+        "out/WtrpGtDsJuJD/packaging/output.json",
+        "out/WtrpGtDsJuJD/packaging/output.json"
+      ]
+    },
+    {
+      "stageName": "qa",
+      "status": "completed",
+      "decision": "continue",
+      "rationale": "QA decision: approve",
+      "startedAt": "2026-02-02 17:18:43",
+      "finishedAt": "2026-02-02 17:18:43",
+      "durationMs": 0,
+      "artifacts": [
+        "out/WtrpGtDsJuJD/qa/output.json",
+        "out/WtrpGtDsJuJD/qa/output.json"
+      ]
+    }
+  ]
+}

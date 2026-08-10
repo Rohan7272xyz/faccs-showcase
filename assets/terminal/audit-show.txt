@@ -1,0 +1,112 @@
+============================================================
+  STORY AUDIT: 1JNZlW_q7_yW
+============================================================
+  Status:       REJECTED
+  Headline:     WebGrader: Training LLMs for Web Development with Self-Evolving Pro...
+  Source URL:   (none)
+  Created:      Aug 10, 2026, 12:42:58 PM
+  Updated:      Aug 10, 2026, 12:44:00 PM
+  Final Decision: CONTINUE
+  Total Artifacts: 18
+------------------------------------------------------------
+  STAGE HISTORY
+------------------------------------------------------------
+  [SCANNER]
+    Status:   completed
+    Decision: continue
+    Rationale: Candidates found
+    Started:  Aug 10, 2026, 12:42:58 PM
+    Finished: Aug 10, 2026, 12:43:18 PM
+    Duration: 20000ms
+    Artifacts:
+      - out/1JNZlW_q7_yW/scanner/output.json
+  [FILTER]
+    Status:   completed
+    Decision: continue
+    Rationale: Candidate selected
+    Started:  Aug 10, 2026, 12:43:18 PM
+    Finished: Aug 10, 2026, 12:43:18 PM
+    Duration: 0ms
+    Artifacts:
+      - out/1JNZlW_q7_yW/filter/output.json
+  [SYNTHESIZER]
+    Status:   completed
+    Decision: continue
+    Rationale: Draft synthesized
+    Started:  Aug 10, 2026, 12:43:55 PM
+    Finished: Aug 10, 2026, 12:43:55 PM
+    Duration: 0ms
+    Artifacts:
+      - out/1JNZlW_q7_yW/synthesizer/output.json
+      - out/1JNZlW_q7_yW/synthesizer/output.json
+      - out/1JNZlW_q7_yW/synthesizer/output.json
+      - out/1JNZlW_q7_yW/synthesizer/output.json
+  [VISUAL]
+    Status:   completed
+    Decision: continue
+    Rationale: Visuals generated
+    Started:  Aug 10, 2026, 12:43:55 PM
+    Finished: Aug 10, 2026, 12:44:00 PM
+    Duration: 5000ms
+    Artifacts:
+      - out/1JNZlW_q7_yW/visual/output.json
+      - out/1JNZlW_q7_yW/visual/output.json
+      - out/1JNZlW_q7_yW/visual/output.json
+      - out/1JNZlW_q7_yW/visual/output.json
+  [PACKAGING]
+    Status:   completed
+    Decision: continue
+    Rationale: Packages created
+    Started:  Aug 10, 2026, 12:44:00 PM
+    Finished: Aug 10, 2026, 12:44:00 PM
+    Duration: 0ms
+    Artifacts:
+      - out/1JNZlW_q7_yW/packaging/output.json
+      - out/1JNZlW_q7_yW/packaging/output.json
+      - out/1JNZlW_q7_yW/packaging/output.json
+      - out/1JNZlW_q7_yW/packaging/output.json
+  [QA]
+    Status:   completed
+    Decision: continue
+    Rationale: QA decision: reject
+    Started:  Aug 10, 2026, 12:44:00 PM
+    Finished: Aug 10, 2026, 12:44:00 PM
+    Duration: 0ms
+    Artifacts:
+      - out/1JNZlW_q7_yW/qa/output.json
+      - out/1JNZlW_q7_yW/qa/output.json
+      - out/1JNZlW_q7_yW/qa/output.json
+      - out/1JNZlW_q7_yW/qa/output.json
+------------------------------------------------------------
+  OUTPUT FILES
+------------------------------------------------------------
+  filter/
+    input.json
+    output.json
+  packaging/
+    input.json
+    instagram_carousel.md
+    output.json
+    package_manifest.json
+    tiktok_script.txt
+  policy/
+    merged_policy.json
+  qa/
+    input.json
+    output.json
+  scanner/
+    input.json
+    output.json
+  synthesizer/
+    input.json
+    output.json
+  visual/
+    bullet_card_1.png
+    bullet_card_2.png
+    bullet_card_3.png
+    headline_card.png
+    input.json
+    manifest.json
+    output.json
+  Output directory: ./out/1JNZlW_q7_yW/
+============================================================

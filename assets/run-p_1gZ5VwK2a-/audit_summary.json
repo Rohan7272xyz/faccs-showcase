@@ -1,0 +1,84 @@
+{
+  "storyId": "p_1gZ5VwK2a-",
+  "status": "approved",
+  "headline": "AlphaMissense\n                      Find root causes of rare geneti...",
+  "sourceUrl": null,
+  "createdAt": "2026-01-31 21:22:46",
+  "updatedAt": "2026-01-31 21:23:07",
+  "stages": [
+    {
+      "stageName": "scanner",
+      "status": "completed",
+      "decision": "continue",
+      "rationale": "Candidates found",
+      "startedAt": "2026-01-31 21:22:46",
+      "finishedAt": "2026-01-31 21:23:07",
+      "durationMs": 21000,
+      "artifacts": [
+        "out/p_1gZ5VwK2a-/scanner/output.json"
+      ]
+    },
+    {
+      "stageName": "filter",
+      "status": "completed",
+      "decision": "continue",
+      "rationale": "Candidate selected",
+      "startedAt": "2026-01-31 21:23:07",
+      "finishedAt": "2026-01-31 21:23:07",
+      "durationMs": 0,
+      "artifacts": [
+        "out/p_1gZ5VwK2a-/filter/output.json"
+      ]
+    },
+    {
+      "stageName": "synthesizer",
+      "status": "completed",
+      "decision": "continue",
+      "rationale": "Draft synthesized",
+      "startedAt": "2026-01-31 21:23:07",
+      "finishedAt": "2026-01-31 21:23:07",
+      "durationMs": 0,
+      "artifacts": [
+        "out/p_1gZ5VwK2a-/synthesizer/output.json"
+      ]
+    },
+    {
+      "stageName": "visual",
+      "status": "completed",
+      "decision": "continue",
+      "rationale": "Visuals generated",
+      "startedAt": "2026-01-31 21:23:07",
+      "finishedAt": "2026-01-31 21:23:07",
+      "durationMs": 0,
+      "artifacts": [
+        "out/p_1gZ5VwK2a-/visual/output.json"
+      ]
+    },
+    {
+      "stageName": "packaging",
+      "status": "completed",
+      "decision": "continue",
+      "rationale": "Packages created",
+      "startedAt": "2026-01-31 21:23:07",
+      "finishedAt": "2026-01-31 21:23:07",
+      "durationMs": 0,
+      "artifacts": [
+        "out/p_1gZ5VwK2a-/packaging/output.json"
+      ]
+    },
+    {
+      "stageName": "qa",
+      "status": "completed",
+      "decision": "continue",
+      "rationale": "QA decision: approve",
+      "startedAt": "2026-01-31 21:23:07",
+      "finishedAt": "2026-01-31 21:23:07",
+      "durationMs": 0,
+      "artifacts": [
+        "out/p_1gZ5VwK2a-/qa/output.json"
+      ]
+    }
+  ],
+  "totalArtifacts": 6,
+  "finalDecision": "continue"
+}
